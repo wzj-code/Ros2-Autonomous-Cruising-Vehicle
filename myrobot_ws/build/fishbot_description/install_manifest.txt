@@ -1,0 +1,16 @@
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot.urdf
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/package.dsv
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+/home/wu/chapt9/myrobot_ws/install/fishbot_description/share/fishbot_description/package.xml

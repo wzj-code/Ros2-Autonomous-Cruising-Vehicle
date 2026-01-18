@@ -1,0 +1,13 @@
+# Target labels
+ xrceagent
+# Source files and their labels
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/CMakeFiles/xrceagent
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/CMakeFiles/xrceagent.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/CMakeFiles/xrceagent-complete.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-build.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-configure.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-download.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-install.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-mkdir.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-patch.rule
+/home/wu/chapt9/myrobot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-update.rule
